@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Weather App</string>
+    <string name="current_weather">当前天气</string>
+    <string name="today">今天</string>
+    <string name="feels_like">体感温度</string>
+    <string name="wind_speed">风速</string>
+    <string name="humidity">湿度</string>
+    <string name="seven_day_forecast">7天预报</string>
+    <string name="hourly_forecast">24小时预报</string>
+    <string name="city_selection">城市选择</string>
+    <string name="search_city">搜索城市</string>
+    <string name="loading">加载中...</string>
+    <string name="refresh">刷新</string>
+    <string name="error_loading_weather">加载天气数据失败</string>
+    <string name="no_alert">暂无预警</string>
+    <string name="weather_alert">天气预警</string>
+</resources>

@@ -1,0 +1,22 @@
+# Android Studio VM Options
+# Increase memory allocation for better performance
+
+# Initial heap size
+-Xms512m
+
+# Maximum heap size - increased for better preview performance
+-Xmx4096m
+
+# Reserved code cache size
+-XX:ReservedCodeCacheSize=512m
+
+# Use G1 garbage collector
+-XX:+UseG1GC
+
+# Max metaspace size
+-XX:MaxMetaspaceSize=512m
+
+# Additional performance settings
+-XX:+HeapDumpOnOutOfMemoryError
+-XX:HeapDumpPath=$USER_HOME/java_error_in_idea.hprof
+-XX:ErrorFile=$USER_HOME/java_error_in_idea.log
