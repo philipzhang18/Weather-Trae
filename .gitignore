@@ -56,7 +56,7 @@ idea/.name
 idea/caches
 idea/modules.xml
 idea/workspace.xml
-.idea/navEditor.xml
+idea/navEditor.xml
 idea/assetWizardSettings.xml
 
 # Keystore files
@@ -87,3 +87,9 @@ ehthumbs.db
 *.bak
 *.swp
 *~.nib
+
+# Performance profiling files
+*.hprof
+
+# Android build outputs
+app/build/
